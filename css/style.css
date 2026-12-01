@@ -1,0 +1,249 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* 全体 */
+
+body{
+    background:aliceblue;
+    color:black;
+}
+
+/* ヘッダー */
+
+header{
+    display: flex;
+    padding:20px 50px;
+    background:white;
+    border-bottom:1px solid lightgray;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight:bold;
+    color:#0ea5e9;
+}
+
+nav{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:8px;
+    background:skyblue;
+    color:black;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:#0ea5e9;
+}
+
+/* メイン */
+
+.main-content{
+    max-width:1100px;
+    margin:50px auto;
+    padding:0 20px;
+}
+
+/* カード */
+
+.card{
+    background:white;
+    border:1px solid lightgray;
+    border-radius:16px;
+    padding:40px;
+    margin-bottom:30px;
+}
+
+/* トップページ */
+
+.profile-card{
+    text-align:center;
+}
+
+.profile-img{
+    width:300px;
+    height:300px;
+    object-fit:cover;
+    border-radius:12px;
+    border:4px solid #38bdf8;
+    margin-bottom:25px;
+}
+
+.profile-card h1{
+    color:#0f172a;
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.profile-card h3{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.profile-card p{
+    margin-bottom:10px;
+}
+
+/* 見出し */
+
+h1{
+    color:#0f172a;
+}
+
+h2{
+    color:#0ea5e9;
+    border-left:5px solid skyblue;
+    padding-left:15px;
+    margin:10px 0 20px;
+}
+
+h3{
+    color:#334155;
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+p{
+    color:#475569;
+}
+
+ul{
+    margin-left:25px;
+}
+
+li{
+    color:#475569;
+    margin-bottom:10px;
+}
+
+/* ボタン */
+
+.button-group{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.button-group a{
+    text-decoration:none;
+    background:#38bdf8;
+    color:#0f172a;
+    padding:12px 24px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+/* 制作物の画像 */
+
+.work-img{
+    width:100%;
+    border-radius:12px;
+    border:1px solid #cbd5e1;
+    margin:20px 0;
+}
+
+.work-main-img{
+    width:100%;
+    max-width:900px;
+    display:block;
+    margin:30px auto;
+    border-radius:12px;
+    border:1px solid #cbd5e1;
+}
+
+.work-sub-img{
+    width:100%;
+    max-width:700px;
+    display:block;
+    margin:25px auto;
+    border-radius:12px;
+    border:1px solid #cbd5e1;
+}
+
+/* お問い合わせ */
+
+.contact-link{
+    color:#2563eb;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.contact-link:hover{
+    text-decoration:underline;
+}
+
+
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#64748b;
+}
+
+/* リンク */
+
+.link-grid{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.link-card{
+    width:280px;
+    background:#ffffff;
+    border:1px solid #dbeafe;
+    border-radius:16px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+
+.link-card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.link-card p{
+    margin-bottom:15px;
+    color:#475569;
+}
+
+.link-card a{
+    display:inline-block;
+    text-decoration:none;
+    background:#38bdf8;
+    color:#0f172a;
+    padding:10px 20px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+
+.link-card .contact-link{
+    display:inline;
+
+    background:none;
+
+    padding:0;
+
+    border-radius:0;
+
+    font-weight:normal;
+
+    color:blue;
+
+    text-decoration:none;
+}
