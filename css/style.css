@@ -1,18 +1,17 @@
-
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
 }
 
-/* 全体 */
+/*全体*/
 
 body{
     background:aliceblue;
     color:black;
 }
 
-/* ヘッダー */
+/*ヘッダー*/
 
 header{
     display: flex;
@@ -45,7 +44,7 @@ nav a:hover{
     background:#0ea5e9;
 }
 
-/* メイン */
+/*メイン*/
 
 .main-content{
     max-width:1100px;
@@ -53,7 +52,7 @@ nav a:hover{
     padding:0 20px;
 }
 
-/* カード */
+/*カード*/
 
 .card{
     background:white;
@@ -63,7 +62,7 @@ nav a:hover{
     margin-bottom:30px;
 }
 
-/* トップページ */
+/*トップページ*/
 
 .profile-card{
     text-align:center;
@@ -93,7 +92,7 @@ nav a:hover{
     margin-bottom:10px;
 }
 
-/* 見出し */
+/*見出し*/
 
 h1{
     color:#0f172a;
@@ -125,7 +124,7 @@ li{
     margin-bottom:10px;
 }
 
-/* ボタン */
+/*ボタン*/
 
 .button-group{
     display:flex;
@@ -144,7 +143,7 @@ li{
     font-weight:bold;
 }
 
-/* 制作物の画像 */
+/*制作物の画像*/
 
 .work-img{
     width:100%;
@@ -171,7 +170,7 @@ li{
     border:1px solid #cbd5e1;
 }
 
-/* お問い合わせ */
+/*お問い合わせ*/
 
 .contact-link{
     color:#2563eb;
@@ -183,15 +182,13 @@ li{
     text-decoration:underline;
 }
 
-
-
 footer{
     text-align:center;
     padding:30px;
     color:#64748b;
 }
 
-/* リンク */
+/*リンク*/
 
 .link-grid{
     display:flex;
@@ -231,7 +228,6 @@ footer{
     font-weight:bold;
 }
 
-
 .link-card .contact-link{
     display:inline;
 
@@ -246,4 +242,105 @@ footer{
     color:blue;
 
     text-decoration:none;
+}
+
+/*ここから12月23日追加分のトップページのデザイン*/
+
+.home-page .main-content{
+    margin:60px auto;
+}
+
+.home-page .profile-card{
+    min-height:460px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:60px 30px;
+    background:white;
+    border:1px solid #dbeafe;
+    border-radius:20px;
+}
+
+.home-page .profile-card .text{
+    width:100%;
+    text-align:center;
+}
+
+/*プロフィール画像*/
+
+.home-page .home-profile-img{
+    display:block;
+    width:120px;
+    height:120px;
+    object-fit:cover;
+    border-radius:50%;
+    border:3px solid #38bdf8;
+    margin:0 auto 20px;
+}
+
+/*プロフィールのラベル大学名*/
+
+.home-page .profile-label,
+.home-page .profile-school{
+    background:#e0f2fe;
+    border-radius:20px;
+}
+
+.home-page .profile-label{
+    display:inline-block;
+    color:#0ea5e9;
+    font-size:0.85rem;
+    font-weight:bold;
+    letter-spacing:3px;
+    margin-bottom:20px;
+    padding:8px 18px;
+}
+
+/*名前*/
+
+.home-page .profile-card h1{
+    font-size:3.5rem;
+    margin-bottom:5px;
+}
+
+.home-page .profile-card h3{
+    font-size:1.1rem;
+    letter-spacing:2px;
+    margin:0 0 20px;
+}
+
+/*大学名*/
+
+.home-page .profile-school{
+    display:inline-block;
+    color:#2563eb;
+    padding:8px 20px;
+    margin-bottom:18px;
+}
+
+/*自己紹介*/
+
+.home-page .profile-description{
+    max-width:550px;
+    margin:0 auto;
+    color:#475569;
+    font-size:1.05rem;
+    line-height:1.9;
+}
+
+/*トップページのボタン*/
+
+.home-page .button-group{
+    margin-top:35px;
+    gap:18px;
+}
+
+.home-page .button-group a{
+    background:#38bdf8;
+    color:#0f172a;
+    padding:14px 28px;
+}
+
+.home-page .button-group a:hover{
+    background:#0ea5e9;
 }
